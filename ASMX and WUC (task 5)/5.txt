@@ -1,0 +1,2 @@
+закинуть бд в App_Data (mdf, ldf), скопировать путь к бд и вставить путь (поменять) в config-е, 
+а также в asmx там, где using (SqlConnection...), под конец обновить ServiceReference1 из второго проекта

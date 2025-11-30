@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebUserControl and ASMX service", "WebApplication4\WebUserControl and ASMX service.csproj", "{187BAAD7-5E52-4C79-BA43-126ECD7ED74D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBaseUIOfASMX", "DataBaseUIOfASMX\DataBaseUIOfASMX.csproj", "{674A9E1F-823B-421F-BF0C-FA39D454D68E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{187BAAD7-5E52-4C79-BA43-126ECD7ED74D} = {187BAAD7-5E52-4C79-BA43-126ECD7ED74D}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{187BAAD7-5E52-4C79-BA43-126ECD7ED74D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{187BAAD7-5E52-4C79-BA43-126ECD7ED74D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{187BAAD7-5E52-4C79-BA43-126ECD7ED74D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{187BAAD7-5E52-4C79-BA43-126ECD7ED74D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{674A9E1F-823B-421F-BF0C-FA39D454D68E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{674A9E1F-823B-421F-BF0C-FA39D454D68E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{674A9E1F-823B-421F-BF0C-FA39D454D68E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{674A9E1F-823B-421F-BF0C-FA39D454D68E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C71C8A77-FD65-48F1-9DE5-75246D2E203F}
+	EndGlobalSection
+EndGlobal

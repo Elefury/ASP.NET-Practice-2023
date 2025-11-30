@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|e:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0432\u0443\u0437\\asp.net (\u0438\u043D\u0444. \u0442\u0435\u0445\u043D)\\authorization page \u002B test (task 1)\\registr\\webform2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\webform2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\webform2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\webform2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\web.release.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\web.release.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\webform3.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\webform3.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\webform3.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\webform3.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\webform3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D008C031-7203-4343-8B80-3933BE0AF5C6}|registr\\registr.csproj|solutionrelative:registr\\webform3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.Release.config",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\Web.Release.config",
+              "RelativeDocumentMoniker": "registr\\Web.Release.config",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\Web.Release.config",
+              "RelativeToolTip": "registr\\Web.Release.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2025-11-30T06:46:24.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\Web.config",
+              "RelativeDocumentMoniker": "registr\\Web.config",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\Web.config",
+              "RelativeToolTip": "registr\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-30T06:46:24.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebForm2.aspx",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm2.aspx",
+              "RelativeDocumentMoniker": "registr\\WebForm2.aspx",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm2.aspx",
+              "RelativeToolTip": "registr\\WebForm2.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2025-11-30T06:46:24.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm2.aspx.cs",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm2.aspx.cs",
+              "RelativeDocumentMoniker": "registr\\WebForm2.aspx.cs",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm2.aspx.cs",
+              "RelativeToolTip": "registr\\WebForm2.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:46:25.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.Debug.config",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\Web.Debug.config",
+              "RelativeDocumentMoniker": "registr\\Web.Debug.config",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\Web.Debug.config",
+              "RelativeToolTip": "registr\\Web.Debug.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2025-11-30T06:46:25.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "packages.config",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\packages.config",
+              "RelativeDocumentMoniker": "registr\\packages.config",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\packages.config",
+              "RelativeToolTip": "registr\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-30T06:46:25.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebForm3.aspx",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm3.aspx",
+              "RelativeDocumentMoniker": "registr\\WebForm3.aspx",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm3.aspx",
+              "RelativeToolTip": "registr\\WebForm3.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2025-11-30T06:46:25.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WebForm3.aspx.cs",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm3.aspx.cs",
+              "RelativeDocumentMoniker": "registr\\WebForm3.aspx.cs",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm3.aspx.cs",
+              "RelativeToolTip": "registr\\WebForm3.aspx.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAB0AAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2025-11-30T06:46:25.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WebForm3.aspx.designer.cs",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm3.aspx.designer.cs",
+              "RelativeDocumentMoniker": "registr\\WebForm3.aspx.designer.cs",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Authorization page \u002B test (task 1)\\registr\\WebForm3.aspx.designer.cs",
+              "RelativeToolTip": "registr\\WebForm3.aspx.designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAKoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2025-11-30T06:46:25.897Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

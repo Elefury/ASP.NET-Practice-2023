@@ -1,0 +1,33 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="ASP.NET_Task6.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            &gt;&gt;
+            <asp:Label ID="Label1" runat="server" Font-Bold="True" ForeColor="Blue" Text="FURNITURE SHOP"></asp:Label>
+&nbsp;&lt;&lt;<br>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                <p>
+                    [Название продукта, изображение, описание]</p>
+            </asp:ContentPlaceHolder>
+            Цена:
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                
+                    &lt;Не указано&gt;
+            </asp:ContentPlaceHolder>
+        &nbsp;<br />
+            <br />
+            <asp:Button ID="Button1" runat="server" Text="Тех. поддержка" />
+        </div>
+    </form>
+</body>
+</html>

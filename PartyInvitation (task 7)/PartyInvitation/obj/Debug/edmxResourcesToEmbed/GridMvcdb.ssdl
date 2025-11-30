@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище dbGridMvcExampleModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <!--Ошибки, обнаруженные при создании:
+предупреждение 6002: В таблице или представлении "TestDBExample.dbo.Invitations" не определен первичный ключ. Ключ был выведен, а определение таблицы или представления было создано в режиме только для чтения.-->
+  <EntityType Name="Invitations">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" />
+    <Property Name="Email" Type="nvarchar" MaxLength="50" />
+    <Property Name="Phone" Type="nvarchar" MaxLength="50" />
+    <Property Name="WillAttend" Type="nvarchar" MaxLength="5" />
+  </EntityType>
+  <EntityContainer Name="Хранилище dbGridMvcExampleModelContainer">
+    <EntitySet Name="Invitations" EntityType="Self.Invitations" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [Invitations].[ID] AS [ID], 
+    [Invitations].[Name] AS [Name], 
+    [Invitations].[Email] AS [Email], 
+    [Invitations].[Phone] AS [Phone], 
+    [Invitations].[WillAttend] AS [WillAttend]
+    FROM [dbo].[Invitations] AS [Invitations]</DefiningQuery>
+    </EntitySet>
+  </EntityContainer>
+</Schema>

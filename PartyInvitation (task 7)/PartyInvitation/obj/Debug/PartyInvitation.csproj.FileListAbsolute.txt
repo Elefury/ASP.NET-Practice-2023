@@ -1,0 +1,248 @@
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\PartyInvitation.dll.config
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\PartyInvitation.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\PartyInvitation.pdb
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\csc.exe
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\csc.exe.config
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\csc.rsp
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\csi.exe
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\csi.exe.config
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\csi.rsp
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.AppContext.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Console.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.IO.Compression.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Net.Http.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.ValueTuple.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\vbc.exe
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\vbc.exe.config
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\vbc.rsp
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\VBCSCompiler.exe
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Helpers.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Mvc.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Razor.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Webpages.Deployment.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Webpages.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Webpages.Razor.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Razor.xml
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Webpages.xml
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Webpages.Deployment.xml
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Webpages.Razor.xml
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Helpers.xml
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\System.Web.Mvc.xml
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\ru\System.Web.Razor.resources.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\ru\System.Web.Webpages.resources.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\ru\System.Web.Webpages.Deployment.resources.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\ru\System.Web.Webpages.Razor.resources.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\ru\System.Web.Helpers.resources.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\bin\ru\System.Web.Mvc.resources.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\obj\Debug\PartyInvitation.csproj.AssemblyReference.cache
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\obj\Debug\PartyInvitation.csproj.CoreCompileInputs.cache
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\obj\Debug\PartyInvitation.csproj.CopyComplete
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\obj\Debug\PartyInvitation.dll
+C:\Users\rusla\source\repos\PartyInvitation\PartyInvitation\obj\Debug\PartyInvitation.pdb
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\PartyInvitation.dll.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\PartyInvitation.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\PartyInvitation.pdb
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\csc.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\csc.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\csc.rsp
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\csi.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\csi.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\csi.rsp
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.AppContext.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Console.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.IO.Compression.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Net.Http.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.ValueTuple.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\vbc.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\vbc.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\vbc.rsp
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\VBCSCompiler.exe
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\EntityFramework.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\EntityFramework.SqlServer.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\GridMvc.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Helpers.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Mvc.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Razor.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Webpages.Deployment.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Webpages.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Webpages.Razor.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\EntityFramework.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\EntityFramework.SqlServer.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Razor.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Webpages.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Webpages.Deployment.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Webpages.Razor.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Helpers.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\System.Web.Mvc.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\EntityFramework.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\System.Web.Razor.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\System.Web.Webpages.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\System.Web.Webpages.Deployment.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\System.Web.Webpages.Razor.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\System.Web.Helpers.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\bin\ru\System.Web.Mvc.resources.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\obj\Debug\PartyInvitation.csproj.AssemblyReference.cache
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\obj\Debug\PartyInvitation.csproj.CoreCompileInputs.cache
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\obj\Debug\PartyInvitation.csproj.CopyComplete
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\obj\Debug\PartyInvitation.dll
+C:\Users\rusla\OneDrive\Рабочий стол\ASP.NET (Инф. техн)\PartyInvitation, task7\PartyInvitation\obj\Debug\PartyInvitation.pdb
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\PartyInvitation.dll.config
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\PartyInvitation.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\PartyInvitation.pdb
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\csc.exe
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\csc.exe.config
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\csc.rsp
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\csi.exe
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\csi.exe.config
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\csi.rsp
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.Managed.Core.targets
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.AppContext.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Collections.Immutable.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Console.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Globalization.Calendars.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.IO.Compression.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.IO.FileSystem.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Net.Http.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Net.Sockets.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Reflection.Metadata.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.ValueTuple.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Xml.XmlDocument.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Xml.XPath.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\vbc.exe
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\vbc.exe.config
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\vbc.rsp
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\VBCSCompiler.exe
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\roslyn\VBCSCompiler.exe.config
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\EntityFramework.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\EntityFramework.SqlServer.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\GridMvc.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\Microsoft.Web.Infrastructure.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Helpers.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Mvc.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Razor.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Webpages.Deployment.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Webpages.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Webpages.Razor.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\EntityFramework.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\EntityFramework.SqlServer.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Razor.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Webpages.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Webpages.Deployment.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Webpages.Razor.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Helpers.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\System.Web.Mvc.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\EntityFramework.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\EntityFramework.SqlServer.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\System.Web.Razor.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\System.Web.Webpages.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\System.Web.Webpages.Deployment.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\System.Web.Webpages.Razor.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\System.Web.Helpers.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\bin\ru\System.Web.Mvc.resources.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\obj\Debug\PartyInvitation.csproj.AssemblyReference.cache
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\obj\Debug\PartyInvitation.csproj.CoreCompileInputs.cache
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\obj\Debug\PartyInv.CBFEC7E5.Up2Date
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\obj\Debug\PartyInvitation.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\PartyInvitation (task 7)\PartyInvitation\obj\Debug\PartyInvitation.pdb

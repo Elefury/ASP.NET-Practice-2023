@@ -1,0 +1,30 @@
+Средства - диспетчер пакетов NuGet - консоль - PM> Install-Package -version 3.0.0 bootstrap
+
+NuGet: установим EntityFramework (?), Grid.Mvc
+
+Меняем ссылки на БД в HomeController.cs 
+
+Создаём БД:
+
+USE [TestDBExample]
+GO
+
+/****** Object:  Table [dbo].[Invitations]    Script Date: 10.05.2023 1:02:09 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Invitations](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[Name] [nvarchar](50) NULL,
+	[Email] [nvarchar](50) NULL,
+	[Phone] [nvarchar](50) NULL,
+	[WillAttend] [nvarchar](5) NULL
+) ON [PRIMARY]
+GO
+
+(x) Добавляем БД так: создаем ADO.NET Entity Data Model (EDM), называем GridMvcdb.edmx; Generate from database
+Microsoft SQL Server, имя сервера: srv-sql19, название БД; 
+называем соединение как dbGridMvcExampleEntities, выбираем первые две галки, модель называем dbGridMvcExampleModel

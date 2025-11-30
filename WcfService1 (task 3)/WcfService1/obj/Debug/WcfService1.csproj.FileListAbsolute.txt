@@ -1,0 +1,14 @@
+C:\Users\rusla\source\repos\WcfService1\WcfService1\bin\WcfService1.dll.config
+C:\Users\rusla\source\repos\WcfService1\WcfService1\bin\WcfService1.dll
+C:\Users\rusla\source\repos\WcfService1\WcfService1\bin\WcfService1.pdb
+C:\Users\rusla\source\repos\WcfService1\WcfService1\obj\Debug\WcfService1.csproj.AssemblyReference.cache
+C:\Users\rusla\source\repos\WcfService1\WcfService1\obj\Debug\WcfService1.csproj.CoreCompileInputs.cache
+C:\Users\rusla\source\repos\WcfService1\WcfService1\obj\Debug\WcfService1.dll
+C:\Users\rusla\source\repos\WcfService1\WcfService1\obj\Debug\WcfService1.pdb
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService1 (task 3)\WcfService1\bin\WcfService1.dll.config
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService1 (task 3)\WcfService1\bin\WcfService1.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService1 (task 3)\WcfService1\bin\WcfService1.pdb
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService1 (task 3)\WcfService1\obj\Debug\WcfService1.csproj.AssemblyReference.cache
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService1 (task 3)\WcfService1\obj\Debug\WcfService1.csproj.CoreCompileInputs.cache
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService1 (task 3)\WcfService1\obj\Debug\WcfService1.dll
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService1 (task 3)\WcfService1\obj\Debug\WcfService1.pdb

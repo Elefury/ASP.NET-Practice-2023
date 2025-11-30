@@ -1,0 +1,18 @@
+CREATE TABLE [dbo].[Customers] (
+    [Id]         INT           IDENTITY (1, 1) NOT NULL,
+    [Surname]    NVARCHAR (50) NULL,
+    [Name]       NVARCHAR (50) NULL,
+    [Patronymic] NVARCHAR (50) NULL,
+    [Birthdate]  NVARCHAR (50) NULL,
+    PRIMARY KEY CLUSTERED ([Id] ASC)
+);
+
+
+CREATE TABLE [dbo].[Orders] (
+    [Id]          INT           IDENTITY (1, 1) NOT NULL,
+    [Name]        NVARCHAR (50) NULL,
+    [Customer_ID] INT           NULL,
+    [Price]       MONEY         NULL,
+    [Quantity]    INT           NULL,
+    PRIMARY KEY CLUSTERED ([Id] ASC)
+);

@@ -1,0 +1,19 @@
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.SuggestedBindingRedirects.cache
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\rusla\source\repos\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+E:\с рабоочего стола\ВУЗ\ASP.NET (Инф. техн)\WcfService and Database (task 4)\WcfService1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb

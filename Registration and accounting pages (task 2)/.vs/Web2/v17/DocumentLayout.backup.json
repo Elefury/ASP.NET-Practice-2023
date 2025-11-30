@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|e:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0432\u0443\u0437\\asp.net (\u0438\u043D\u0444. \u0442\u0435\u0445\u043D)\\registration and accounting pages (task 2)\\web2\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|solutionrelative:web2\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\web2\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|solutionrelative:web2\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\web2\\webform2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|solutionrelative:web2\\webform2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\web2\\webform2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24F08EB-B4C0-45F2-94D9-24CB933FA35C}|Web2\\Web2.csproj|solutionrelative:web2\\webform2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebForm2.aspx.cs",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm2.aspx.cs",
+              "RelativeDocumentMoniker": "Web2\\WebForm2.aspx.cs",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm2.aspx.cs",
+              "RelativeToolTip": "Web2\\WebForm2.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2025-11-30T07:03:51.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebForm2.aspx",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm2.aspx",
+              "RelativeDocumentMoniker": "Web2\\WebForm2.aspx",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm2.aspx",
+              "RelativeToolTip": "Web2\\WebForm2.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2025-11-30T07:03:51.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "Web2\\WebForm1.aspx.cs",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm1.aspx.cs",
+              "RelativeToolTip": "Web2\\WebForm1.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2025-11-30T07:03:51.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "Web2\\WebForm1.aspx",
+              "ToolTip": "E:\\\u0441 \u0440\u0430\u0431\u043E\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430\\\u0412\u0423\u0417\\ASP.NET (\u0418\u043D\u0444. \u0442\u0435\u0445\u043D)\\Registration and accounting pages (task 2)\\Web2\\WebForm1.aspx",
+              "RelativeToolTip": "Web2\\WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T07:03:53.037Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
